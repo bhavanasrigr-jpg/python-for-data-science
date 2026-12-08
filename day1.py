@@ -7,8 +7,10 @@ Original file is located at
     https://colab.research.google.com/drive/1qXwGG9W1Nfruha0Xh6xP7rOk6Zn8ImZz
 """
 
+#printing hello
 print("hello")
 
+#type conversion
 a=4
 b=3
 c=2 + 4j
